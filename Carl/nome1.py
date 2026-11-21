@@ -85,3 +85,34 @@ print(" ")
 # for aluno in alunitos:
 #     aluno.calc_media()
 #     aluno.mostrar_arquivos_aluno()
+
+discontoT = False
+if discontoT == True:
+    disconto = produtos_e - produtos_e / 10
+preco = produtos_e - disconto + resultado
+
+class produtosL:
+    def __init__(self, nome, preco):
+        self.nome = nome
+        self.preco = preco
+class usuario:
+    def __init__(self, nome, id_L, localizacao, senha, email):
+        self.nome = nome
+        self.id_L = id_L
+        self.email = email
+        self.localizacao = localizacao
+        self.senha = senha
+class carrinho:
+    def __init__(self):
+        
+    def calcfretes(self, distancia, tempo):
+        distancia = 0
+        tempo = distancia * 0.75
+        resultado = tempo + distancia
+        return resultado
+    def add_produto(produtosL):
+        produtos_e = 0
+        produtos_e_I = []
+        produtos_e = 
+        produtos_e_I.append(produtosL)
+        
