@@ -86,11 +86,6 @@ print(" ")
 #     aluno.calc_media()
 #     aluno.mostrar_arquivos_aluno()
 
-discontoT = False
-if discontoT == True:
-    disconto = produtos_e - produtos_e / 10
-preco = produtos_e - disconto + resultado
-
 class produtosL:
     def __init__(self, nome, preco):
         self.nome = nome
@@ -103,16 +98,41 @@ class usuario:
         self.localizacao = localizacao
         self.senha = senha
 class carrinho:
-    def __init__(self):
-        
+    def __init__(self, id_L):
+        id_C = id_L
+        produto_e = 0
+        produtos_e_I = []
     def calcfretes(self, distancia, tempo):
+        transito = 0
+        transito = range(11)
         distancia = 0
-        tempo = distancia * 0.75
+        distancia = range(25) + 1
+        tempo = distancia * 0.75 + transito * 1.5
         resultado = tempo + distancia
         return resultado
-    def add_produto(produtosL):
-        produtos_e = 0
-        produtos_e_I = []
-        produtos_e = 
-        produtos_e_I.append(produtosL)
-        
+    def add_produto(self, produtosL):
+        produto_e += produtosL.preco
+        produtos_e_I.append(produtosL.nome)
+    def calc_precos(self, produtos_e, resultado):
+        self.calcfretes
+        precos = produtos_e + resultado
+        print(precos)
+    def remover_produtos(self, produtosL, produto_e, produtos_e_i):
+        print(produtos_e_I)
+        remove = int(input("escolha um produto para remover com um numero começando em 1")) - 1
+        produtoPR = produtos_e_i[remove]
+        produtos_e_i - produtos_e_i[remove]
+        produto_e -= produtoPR.preco
+produto1 = produtosL("feijao", -0.0)
+produto2 = produtosL("xbps5", 999.99)
+produto3 = produtosL("feijao da ada", 110)
+produto4 = produtosL("linguica", -0.00)
+produto5 = produtosL("feijao branco", 99999999999999999999999)
+produto6 = produtosL("tinta branca de feijao", 1)
+produto7 = produtosL("feijao preto", -999)
+produto8 = produtosL("arroz", 1)
+produto9 = produtosL("arroz com feijao", 1000)
+produto10 = produtosL("GtA", 79.99)
+produto11 = produtosL("feijao2", 999999999999999999999999999999999999999999999999999999)
+produto12 = produtosL("placa 10 + 9 = 21", 21)
+pedido1 = 
